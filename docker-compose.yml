@@ -1,0 +1,10 @@
+# Yerelde yayın sürümünü denemek için: docker compose up --build  →  http://localhost:8080
+services:
+  web:
+    build:
+      context: .
+      args:
+        VITE_FORM_ENDPOINT: ${VITE_FORM_ENDPOINT:-}
+    ports:
+      - "8080:10000"
+    restart: unless-stopped

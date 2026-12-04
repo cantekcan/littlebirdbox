@@ -1,0 +1,8 @@
+Nexa icin lisansli yazi tipi dosyalarini buraya koyun (woff2 formatinda):
+
+  Nexa-Regular.woff2    (govde metni)
+  Nexa-SemiBold.woff2   (kucuk basliklar, dugmeler) - yoksa Nexa Bold da olur
+
+Dosyalari koyduktan sonra src/styles.css basindaki iki url(...) yorumunu acin.
+O zamana kadar site Montserrat ile acilir.
+Basliklar Bodoni Moda'dir (Google Fonts), ek dosya gerekmez.

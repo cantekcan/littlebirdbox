@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.claude
+kaynak-gorseller
+Dockerfile
+.dockerignore
+docker-compose.yml
+render.yaml
+*.md

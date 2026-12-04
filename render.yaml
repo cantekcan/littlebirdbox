@@ -1,0 +1,13 @@
+# Render "Blueprint": depoyu bağlayınca servis bu ayarlarla kurulur.
+services:
+  - type: web
+    name: littlebirdbox
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      # Formspree adresi (https://formspree.io/f/xxxx). Panelde elle girilir, depoya yazılmaz.
+      - key: VITE_FORM_ENDPOINT
+        sync: false
